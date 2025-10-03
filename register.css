@@ -1,0 +1,73 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url(Images/pexels-itfeelslikefilm-590496.jpg);
+    background-size: cover;
+}
+.heading{
+    display: flex;
+    justify-content:left;
+    align-items:left;
+    flex-direction:row;
+    margin-right: 1200px;
+    color: white;
+    margin-top: 0px;
+}
+
+h2{
+    color: white;
+}
+h2:hover{
+    color: gray;
+    font-size: 160%;
+}
+.reg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.txt{
+    width: 260px;
+    height: 30px;
+    border-radius: 15px;
+    background: transparent;
+    color: white;
+    border: 2px solid gray;
+    transition: 0.45s;
+
+}
+.txt:hover{
+    width: 280px;
+    height: 35px;
+    border-radius: 15px;
+    background-color: rgba(128, 128, 128, 0.216);
+    transition: 0.45s;
+
+}
+.but{
+    width: 200px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: transparent;
+    transition: 0.45s;
+}
+.but:hover{
+    width: 220px;
+    height: 40px;
+    background-color: rgb(0, 255, 0);
+    transition: 0.45s;
+
+}
+.vh{
+    color: white;
+    transition: 0.45s;
+}
+.vh:hover{
+    color: rgb(0, 21, 255);
+    transition: 0.45s;
+}
